@@ -13,11 +13,12 @@ repos:
         types: [python]
       - id: mypy
         name: mypy
-        entry: uv run mypy
+        entry: uv run mypy barangay_api
         language: system
         types: [python]
+        pass_filenames: false
       - id: pip-audit
         name: pip-audit
-        entry: uv run pip-audit --desc on --format json
+        entry: uv run pip-audit --desc "off"
         language: system
         pass_filenames: false

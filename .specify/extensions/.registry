@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "extensions": {
+    "prespec": {
+      "version": "0.4.0",
+      "source": "local",
+      "manifest_hash": "sha256:4173ac205711e38cdcbbac46034be96388759e57a136c8e4d81f68c82ca30ff3",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "kilocode": [
+          "speckit.prespec.idea",
+          "speckit.prespec.playthrough"
+        ]
+      },
+      "registered_skills": [],
+      "installed_at": "2026-09-07T12:28:32.345113+00:00"
+    }
+  }
+}
