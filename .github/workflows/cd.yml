@@ -59,7 +59,6 @@ jobs:
             ${{ env.GHCR_IMAGE }}
           tags: |
             type=raw,value=${{ github.ref_name }}
-            type=raw,value=latest
 
       - uses: docker/build-push-action@v6
         with:
